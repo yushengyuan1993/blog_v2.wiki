@@ -1,5 +1,5 @@
 ### I Don't Know Front-End
 
-- [HTML](https://www.yvshare.cn/)
+- [HTML](wiki/HTML)
 - [CSS](https://www.yvshare.cn/)
 - [JavaScript](https://www.yvshare.cn/)
